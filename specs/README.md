@@ -45,8 +45,8 @@ sections agree. A **living architecture** fixes that with structure:
 | [`README.md`](./README.md) | index · contract · conventions | ✅ approved |
 | [`vision.md`](./vision.md) | product vision · business analysis | ✅ approved |
 | [`roadmap.md`](./roadmap.md) | 16-week roadmap · phase gates · risks | ✅ approved |
-| [`requirements.md`](./requirements.md) | req-ID registry (SRS) | ⬜ stub |
-| [`traceability.md`](./traceability.md) | REQ ↔ spec ↔ code ↔ test ↔ week | ⬜ stub |
+| [`requirements.md`](./requirements.md) | req-ID registry (SRS) | ✅ 70 reqs |
+| [`traceability.md`](./traceability.md) | REQ ↔ spec ↔ code ↔ test ↔ week | ✅ 70 rows |
 | [`architecture.md`](./architecture.md) | C4 diagrams · services · API · standards | ⬜ stub |
 | [`database.md`](./database.md) | ER · normalization · indexes · views · dictionary | ⬜ stub |
 | [`data_engineering.md`](./data_engineering.md) | ETL/ELT · quality · lineage · governance | ⬜ stub |
@@ -81,7 +81,7 @@ When the code moves, the badge moves with it — never the reverse.
 
 ## 4. Requirement IDs
 
-`REQ-<DOMAIN>-<NNN>` — e.g. `REQ-RES-001`, `REQ-GAT-042`, `REQ-SEC-007`.
+`REQ-<DOMAIN>-<NNN>` — e.g. `REQ-RES-001`, `REQ-JD-004`, `REQ-SEC-001`.
 
 Domain prefixes:
 
@@ -103,6 +103,7 @@ Domain prefixes:
 | `MLO` | MLOps / CI / deploy / monitoring |
 | `APP` | Application / UI |
 | `POR` | Portfolio / docs / interview |
+| `NFR` | Non-functional (performance, reliability, cost, observability) |
 
 Rules:
 
