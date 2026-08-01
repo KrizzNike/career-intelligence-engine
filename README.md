@@ -38,6 +38,11 @@ Streamlit app ── candidate-facing UI
 
 A complete write-up with component-level diagrams lands in `docs/architecture.md` during **Week 15**.
 
+> **Living source of truth:** `specs/` is the authoritative architecture —
+> requirements, design, and roadmap with per-requirement status badges, kept
+> consistent under the [Consistency Contract](specs/README.md#5-the-consistency-contract).
+> Read it before touching code.
+
 ---
 
 ## 3. Tech Stack
