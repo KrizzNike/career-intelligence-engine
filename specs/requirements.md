@@ -226,8 +226,9 @@ today.
 
 ## 6. Machine Learning (`REQ-ML-*`) — home: `ml.md`
 
-- **REQ-ML-001** — 3-method candidate↔job matching. **Status:** `[implemented]`
-  (`src/ml/matching_engine.py`) · Must · W6
+- **REQ-ML-001** — 3-method candidate↔job matching. **Status:** `[partial]`
+  (`src/ml/matching_engine.py`; `match_method` enum drift — roadmap §4.3) ·
+  Must · W6
 - **REQ-ML-002** — Explainable 5-component readiness score. **Status:**
   `[implemented]` — Week 7, **uncommitted** (`src/ml/scoring_engine.py`) ·
   Must · W7
@@ -391,7 +392,7 @@ today.
 | TAX | 4 | 3 | 1 | 0 | 0 |
 | DB | 6 | 4 | 1 | 0 | 1 |
 | DE | 7 | 5 | 0 | 0 | 2 |
-| ML | 6 | 3 | 1 | 0 | 2 |
+| ML | 6 | 2 | 2 | 0 | 2 |
 | RAG | 5 | 0 | 0 | 5 | 0 |
 | LLM | 6 | 0 | 0 | 3 | 3 |
 | AGT | 5 | 0 | 0 | 5 | 0 |
@@ -401,7 +402,7 @@ today.
 | APP | 2 | 0 | 0 | 2 | 0 |
 | NFR | 6 | 4 | 2 | 0 | 0 |
 | POR | 2 | 0 | 1 | 1 | 0 |
-| **Total** | **76** | **35** | **7** | **23** | **11** |
+| **Total** | **76** | **34** | **8** | **23** | **11** |
 
 > Ledger truth-checked against the repo inventory: parsing/matching/scoring/
 > schema implemented; RAG/agents/app/BI/CI planned; LLM gateway/procs/training

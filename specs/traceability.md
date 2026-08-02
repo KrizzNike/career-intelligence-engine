@@ -49,7 +49,7 @@ updated: 2026-08-02
 | REQ-DE-005 | Data-quality gates | data_engineering | `[implemented]` | `sql/validation/01_data_validation.sql` | 3 |
 | REQ-DE-006 | Pipeline scheduling | data_engineering | `[deferred]` (v2) | — | — |
 | REQ-DE-007 | Schema migrations | data_engineering | `[deferred]` (v2) | — | — |
-| REQ-ML-001 | 3-method matching | ml | `[implemented]` | `src/ml/matching_engine.py` | 6 |
+| REQ-ML-001 | 3-method matching | ml | `[partial]` | `src/ml/matching_engine.py` (match_method enum drift, roadmap §4.3) | 6 |
 | REQ-ML-002 | 5-component readiness score | ml | `[implemented]` (W7, uncommitted) | `src/ml/scoring_engine.py` | 7 |
 | REQ-ML-003 | Embedding similarity | ml | `[implemented]` | `matching_engine` (all-MiniLM-L6-v2) | 6 |
 | REQ-ML-004 | Score versioning | ml | `[partial]` | `Career_Readiness.model_version` | 7+ |

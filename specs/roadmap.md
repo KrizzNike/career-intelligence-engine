@@ -128,6 +128,11 @@ Phase gates guard the boundaries (see §3).
 
 1. **W5 bug:** preferred skills never split → `is_required=0` dead path (`docs/week5_report.md` §9.2).
 2. **No test file** for matching engine (W6).
+3. **`match_method` enum drift (W6):** `sql/ddl/02_tables.sql` defines
+   `ENUM('tfidf','embedding','hybrid')` but `src/ml/matching_engine.py:189`
+   writes `method="skill_overlap"` — an INSERT for the overlap method would
+   fail under strict mode. Fix the enum (add `'skill_overlap'`) or align the
+   code; add a regression test. Flagged from `specs/database.md` §2.4.
 3. **Week 7 scoring** untracked in git — commit it.
 4. **Real corpora** open: Kaggle resume + Glassdoor JD download + PII scrub (`docs/research.md` §7 items 2–3).
 5. **No stored procs/triggers** anywhere — defer to v2 (documented in [`database.md`](./database.md) once authored).

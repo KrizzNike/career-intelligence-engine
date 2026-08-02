@@ -48,7 +48,7 @@ sections agree. A **living architecture** fixes that with structure:
 | [`requirements.md`](./requirements.md) | req-ID registry (SRS) | ✅ 70 reqs |
 | [`traceability.md`](./traceability.md) | REQ ↔ spec ↔ code ↔ test ↔ week | ✅ 70 rows |
 | [`architecture.md`](./architecture.md) | C4 diagrams · services · API · standards | ✅ C1–C4 + CLI/API + standards |
-| [`database.md`](./database.md) | ER · normalization · indexes · views · dictionary | ⬜ stub |
+| [`database.md`](./database.md) | ER · normalization · indexes · views · dictionary | ✅ 15 tables + 5 views |
 | [`data_engineering.md`](./data_engineering.md) | ETL/ELT · quality · lineage · governance | ⬜ stub |
 | [`ml.md`](./ml.md) | features · training · explainability · registry | ⬜ stub |
 | [`rag.md`](./rag.md) | chunking · hybrid search · citations · eval | ⬜ stub |
