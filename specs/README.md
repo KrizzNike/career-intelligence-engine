@@ -54,7 +54,7 @@ sections agree. A **living architecture** fixes that with structure:
 | [`rag.md`](./rag.md) | chunking · hybrid search · citations · eval | ✅ design (W9–10) |
 | [`llm_gateway.md`](./llm_gateway.md) | providers · routing · prompts · safety · memory | ✅ design (Ollama v1) |
 | [`agents.md`](./agents.md) | 10 agents · orchestration · monitoring | ✅ 10 agents, W11 |
-| [`security.md`](./security.md) | auth · encryption · injection · compliance | ⬜ stub |
+| [`security.md`](./security.md) | auth · encryption · injection · compliance | ✅ PII + LLM-sec + posture |
 | [`mlops.md`](./mlops.md) | Docker · CI/CD · registry · monitoring | ⬜ stub |
 | [`portfolio.md`](./portfolio.md) | README · bullets · LinkedIn · interview guide | ⬜ stub |
 
