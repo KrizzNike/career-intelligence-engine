@@ -133,6 +133,10 @@ Phase gates guard the boundaries (see §3).
    writes `method="skill_overlap"` — an INSERT for the overlap method would
    fail under strict mode. Fix the enum (add `'skill_overlap'`) or align the
    code; add a regression test. Flagged from `specs/database.md` §2.4.
+4. **`model_version` drift (W7):** `scoring_engine.py` dataclass defaults
+   `model_version="v1.0"` while `sql/ddl/02_tables.sql` defaults `'v0.1'` —
+   reconcile to one value before Week-7 scores persist. Flagged from
+   `specs/ml.md` §3.3.
 3. **Week 7 scoring** untracked in git — commit it.
 4. **Real corpora** open: Kaggle resume + Glassdoor JD download + PII scrub (`docs/research.md` §7 items 2–3).
 5. **No stored procs/triggers** anywhere — defer to v2 (documented in [`database.md`](./database.md) once authored).

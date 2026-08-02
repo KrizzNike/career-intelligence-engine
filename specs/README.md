@@ -50,7 +50,7 @@ sections agree. A **living architecture** fixes that with structure:
 | [`architecture.md`](./architecture.md) | C4 diagrams · services · API · standards | ✅ C1–C4 + CLI/API + standards |
 | [`database.md`](./database.md) | ER · normalization · indexes · views · dictionary | ✅ 15 tables + 5 views |
 | [`data_engineering.md`](./data_engineering.md) | ETL/ELT · quality · lineage · governance | ✅ ETL + quality + manifest |
-| [`ml.md`](./ml.md) | features · training · explainability · registry | ⬜ stub |
+| [`ml.md`](./ml.md) | features · training · explainability · registry | ✅ matching + readiness |
 | [`rag.md`](./rag.md) | chunking · hybrid search · citations · eval | ⬜ stub |
 | [`llm_gateway.md`](./llm_gateway.md) | providers · routing · prompts · safety · memory | ⬜ stub |
 | [`agents.md`](./agents.md) | 10 agents · orchestration · monitoring | ⬜ stub |
