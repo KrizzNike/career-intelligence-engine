@@ -56,7 +56,7 @@ sections agree. A **living architecture** fixes that with structure:
 | [`agents.md`](./agents.md) | 10 agents · orchestration · monitoring | ✅ 10 agents, W11 |
 | [`security.md`](./security.md) | auth · encryption · injection · compliance | ✅ PII + LLM-sec + posture |
 | [`mlops.md`](./mlops.md) | Docker · CI/CD · registry · monitoring | ✅ tests + CI + dashboards |
-| [`portfolio.md`](./portfolio.md) | README · bullets · LinkedIn · interview guide | ⬜ stub |
+| [`portfolio.md`](./portfolio.md) | README · bullets · LinkedIn · interview guide | ✅ full pack |
 
 `⬜ stub` files carry frontmatter + outline only. Each is filled **one-by-one**
 (dependency order in §7) and **reviewed** before the next is started.
