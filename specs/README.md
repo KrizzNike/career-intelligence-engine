@@ -52,7 +52,7 @@ sections agree. A **living architecture** fixes that with structure:
 | [`data_engineering.md`](./data_engineering.md) | ETL/ELT · quality · lineage · governance | ✅ ETL + quality + manifest |
 | [`ml.md`](./ml.md) | features · training · explainability · registry | ✅ matching + readiness |
 | [`rag.md`](./rag.md) | chunking · hybrid search · citations · eval | ✅ design (W9–10) |
-| [`llm_gateway.md`](./llm_gateway.md) | providers · routing · prompts · safety · memory | ⬜ stub |
+| [`llm_gateway.md`](./llm_gateway.md) | providers · routing · prompts · safety · memory | ✅ design (Ollama v1) |
 | [`agents.md`](./agents.md) | 10 agents · orchestration · monitoring | ⬜ stub |
 | [`security.md`](./security.md) | auth · encryption · injection · compliance | ⬜ stub |
 | [`mlops.md`](./mlops.md) | Docker · CI/CD · registry · monitoring | ⬜ stub |
