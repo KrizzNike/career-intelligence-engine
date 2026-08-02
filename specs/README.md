@@ -55,7 +55,7 @@ sections agree. A **living architecture** fixes that with structure:
 | [`llm_gateway.md`](./llm_gateway.md) | providers · routing · prompts · safety · memory | ✅ design (Ollama v1) |
 | [`agents.md`](./agents.md) | 10 agents · orchestration · monitoring | ✅ 10 agents, W11 |
 | [`security.md`](./security.md) | auth · encryption · injection · compliance | ✅ PII + LLM-sec + posture |
-| [`mlops.md`](./mlops.md) | Docker · CI/CD · registry · monitoring | ⬜ stub |
+| [`mlops.md`](./mlops.md) | Docker · CI/CD · registry · monitoring | ✅ tests + CI + dashboards |
 | [`portfolio.md`](./portfolio.md) | README · bullets · LinkedIn · interview guide | ⬜ stub |
 
 `⬜ stub` files carry frontmatter + outline only. Each is filled **one-by-one**
