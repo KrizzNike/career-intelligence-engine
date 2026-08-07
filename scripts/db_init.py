@@ -104,8 +104,8 @@ def _split_statements(sql_text: str) -> list[str]:
 
     Strips `--` comments and blank lines first, then splits on `;` at end of
     line. Sufficient for our hand-written DDL/DML/views — none of our SQL
-    embeds a literal `\`;\\n` inside a string (the only failure mode of this
-    naive splitter) as of Week 3.
+    embeds a literal backslash-escaped newline inside a string (the only
+    failure mode of this naive splitter) as of Week 3.
     """
     kept = [ln for ln in sql_text.splitlines()
             if ln.strip() and not ln.strip().startswith("--")]
