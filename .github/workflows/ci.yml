@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt -r requirements-ml.txt
+      - run: ruff check src tests scripts
+      - run: pytest -q tests/unit/test_taxonomy.py tests/unit/test_matching_engine.py tests/unit/test_rag_and_agents.py
+
+  database-tests:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: test
+          MYSQL_DATABASE: career_intelligence
+        ports: ["3306:3306"]
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -ptest"
+          --health-interval=10s --health-timeout=5s --health-retries=12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt -r requirements-ml.txt
+      - run: python scripts/db_init.py
+        env:
+          DB_HOST: 127.0.0.1
+          DB_PASSWORD: test
+      - run: pytest -q tests/unit
+        env:
+          DB_HOST: 127.0.0.1
+          DB_PASSWORD: test

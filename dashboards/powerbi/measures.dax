@@ -1,0 +1,11 @@
+Average Readiness = AVERAGE(v_fact_candidate_match[readiness_score])
+
+Candidate Count = DISTINCTCOUNT(v_fact_candidate_match[candidate_id])
+
+Gap Count = SUM(v_fact_candidate_match[gap_flag])
+
+Market Required Skills = SUM(v_fact_candidate_match[is_required_by_market])
+
+Candidate Skill Coverage = DIVIDE(SUM(v_fact_candidate_match[has_skill]), COUNTROWS(v_fact_candidate_match))
+
+Readiness Gap = 100 - [Average Readiness]
