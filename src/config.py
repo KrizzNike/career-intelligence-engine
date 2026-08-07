@@ -2,14 +2,18 @@
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 # Project root = parent of src/
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
+load_dotenv(PROJECT_ROOT / ".env")
+
 
 def get_env(key: str, default=None) -> str:
-    """Return env var, falls back to .env (loaded lazily so tests don't need dotenv)."""
+    """Return env var, preferring the process environment and falling back to .env."""
     val = os.environ.get(key)
-    if val is None and default is not None:
+    if val is None:
         return default
     return val
 

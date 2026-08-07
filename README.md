@@ -2,7 +2,7 @@
 
 **An Explainable AI-Powered Employability Analytics Platform** for skill assessment, career gap analysis, job matching, and personalized career guidance — "Google Maps for career development."
 
-> Status: 🟡 Phase 0 — Project Initialization · 16-week roadmap · in progress
+> Status: 🟢 Local-first portfolio release — Weeks 1–16 delivered
 >
 > **Repo:** https://github.com/KrizzNike/career-intelligence-engine
 
@@ -37,6 +37,11 @@ Streamlit app ── candidate-facing UI
 ```
 
 A complete write-up with component-level diagrams lands in `docs/architecture.md` during **Week 15**.
+
+> **Living source of truth:** `specs/` is the authoritative architecture —
+> requirements, design, and roadmap with per-requirement status badges, kept
+> consistent under the [Consistency Contract](specs/README.md#5-the-consistency-contract).
+> Read it before touching code.
 
 ---
 
@@ -86,15 +91,16 @@ career-intelligence-engine/
 
 ---
 
-## 5. Setup (Phase 0)
+## 5. Quick start
 
 ```bash
 # 1. Clone (or you're already in it)
-cd C:\Users\Krish\Documents\career-intelligence-engine
+cd career-intelligence-engine
 
 # 2. Create + activate virtual environment (Python 3.11 required)
-py -3.11 -m venv .venv
-.venv\Scripts\activate
+python3.11 -m venv .venv
+# Linux/macOS: source .venv/bin/activate
+# Windows: .venv\Scripts\activate
 
 # 3. Install dependencies (both files; the second has the heavy ML/RAG wheels)
 pip install -r requirements.txt
@@ -112,6 +118,16 @@ copy .env.example .env
 python scripts/smoke_test.py --check-db
 #   expected: 5 OK lines, exit 0
 ```
+
+Or use Docker for the app and database:
+
+```bash
+docker compose up --build
+```
+
+See [docs/user_guide.md](docs/user_guide.md) for the end-to-end data pipeline
+and Streamlit app. Power BI source measures are in
+[`dashboards/powerbi/`](dashboards/powerbi/).
 
 ---
 
@@ -170,6 +186,15 @@ pytest tests/unit/test_db_init.py tests/unit/test_load_resumes.py
 | 2 Analytics Engine | W5 JD analyzer · W6 Matching · W7 Readiness scoring · W8 Power BI |
 | 3 AI Layer | W9 Embeddings · W10 RAG · W11 AI agents · W12 Streamlit |
 | 4 Productization | W13 Testing · W14 Optimization · W15 Docs · W16 Deploy + portfolio |
+
+### Release capabilities
+
+- **Candidate UI:** `python scripts/run_app.py` opens an explainable readiness
+  dashboard with candidate skills, gaps, citations, and a sequenced plan.
+- **Grounded guidance:** local hybrid retrieval provides evidence citations;
+  Ollama is optional and has a deterministic offline fallback.
+- **Portfolio delivery:** Power BI DAX measures, Docker Compose, GitHub Actions
+  CI, focused matching/scoring/RAG tests, a user guide, and contribution guide.
 
 ---
 

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Career Intelligence Engine</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 2rem; line-height: 1.5; }
+      .card { border: 1px solid #ddd; padding: 1rem; margin-bottom: 1rem; border-radius: 8px; }
+      button { padding: 0.5rem 0.8rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Career Intelligence Engine</h1>
+    <p>Frontend-ready candidate insights backed by the verified backend services.</p>
+    <button onclick="loadCandidates()">Load candidates</button>
+    <div id="results"></div>
+    <script>
+      async function loadCandidates() {
+        const res = await fetch('/api/candidates');
+        const candidates = await res.json();
+        const container = document.getElementById('results');
+        container.innerHTML = candidates.map((candidate) => `<div class="card"><strong>${candidate.name}</strong><br/>Role: ${candidate.role}</div>`).join('');
+      }
+    </script>
+  </body>
+</html>
